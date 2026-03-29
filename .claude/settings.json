@@ -1,0 +1,26 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run *)",
+      "Bash(node *)",
+      "Bash(git status)",
+      "Bash(git diff *)",
+      "Bash(git add *)",
+      "Bash(git commit *)",
+      "Bash(docker-compose *)",
+      "Read(**)",
+      "Edit(src/**)",
+      "Edit(.claude/**)"
+    ],
+    "deny": [
+      "Read(.env)",
+      "Read(.env.*)",
+      "Bash(rm -rf *)",
+      "Bash(DROP *)",
+      "Bash(curl * | bash)"
+    ]
+  },
+  "env": {
+    "NODE_ENV": "development"
+  }
+}
